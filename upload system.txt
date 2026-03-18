@@ -1,0 +1,15 @@
+je veux que la logique ne s'applique pas juste a la boutique qui veut en avoir deux, mais a la creation d'une boutique aussi, la boutique doit etre certifie avant d'etre creer pour qu'elle soit une boutique officielle. 
+
+Pareillement pour les livreurs, l'admin doit avoir le dossier complet des livreurs, comportants, leur nom, prenom, age, photo, domicile, hobits, motivations,  etc, en gros , le livreur doit etre certifié egalement par l'admin et visible par le super admin et je veux un système de calcul permettant de payer les livreurs selon leur perfomance, plus les primes de bonnes conduites
+
+Warning: Cannot modify header information - headers already sent by (output started at C:\xampp\htdocs\marketplace\includes\header.php:101) in C:\xampp\htdocs\marketplace\includes\functions.php on line 68
+
+Warning: require_once(../includes/config.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\marketplace\boutique.php on line 2Fatal error: Uncaught Error: Failed opening required '../includes/config.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\marketplace\boutique.php:2 Stack trace: #0 {main} thrown in C:\xampp\htdocs\marketplace\boutique.php on line 2
+
+Apres que la demande a ete approuve par l'admin, la boutique doit maintenant recevoir le message puis etre rediriger vers son espace, ou il pourra gerer sa boutique: ajouter ses prdoduits, gerer ses produits etc. Mais tous les produits de toutes les boutiques seront reperterioés dans le marché, en précisant sa boutique d'appartenace ecrit quelque part. Inclus aussi, la possibilité de noter ou l'appréciation du produit, le client doit pouvoir apprécier ou faire un retour sur le produit, s'il est défaillant ou pas ! Que ça soit au niveau des boutique, et au niveau Shop Express 
+
+Il faut également penser à definir un administrateur par zone, ou par ville , qui pourra gérer les boutiques de cette zone. Et c'est le super admin qui doit les dispeser selon leurs informations ( les admins ). ET bien sur le super admin aura une vue encore plus global de tous le système avec des boutiques par zone etc.
+
+
+
+Et dans les produits, l'orsqu'on voit les détails, le produit doit avoir plus angle de vu ou photos du produit
